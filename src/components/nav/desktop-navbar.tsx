@@ -44,11 +44,9 @@ function NavLink({ to, text }: { to: string; text: string }) {
 
 function AnchorNavLink({ href, text }: { href: string; text: string }) {
   return (
-    <a href={href}>
-      <div key={href} className="mb-2 flex items-center gap-3 rounded-lg p-3">
-        <p
-          className={`hover:text-primary-base text-[20px] leading-none font-medium`}
-        >
+    <a href={new URL(href, window.location.origin).href}>
+      <div className="mb-2 flex items-center gap-3 rounded-lg p-3">
+        <p className="hover:text-primary-base text-[20px] leading-none font-medium">
           {text}
         </p>
       </div>

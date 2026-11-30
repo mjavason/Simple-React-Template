@@ -85,21 +85,19 @@ export const router = createBrowserRouter(
         {
           element: <PrivateRoute />,
           loader: privateRouteLoader,
-          children: [
-            ...privateRoutes.map((route) => {
-              const Comp = route.component;
+          children: privateRoutes.map((route) => {
+            const Comp = route.component;
 
-              return {
-                path: route.path,
-                element: <Comp />,
-              };
-            }),
+            return {
+              path: route.path,
+              element: <Comp />,
+            };
+          }),
+        },
 
-            {
-              path: '*',
-              element: <NotFound />,
-            },
-          ],
+        {
+          path: '*',
+          element: <NotFound />,
         },
       ],
     },
