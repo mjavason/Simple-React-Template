@@ -10,7 +10,7 @@ export default function MobileNavbar() {
 
   return (
     <>
-      <header className="text-core-black relative z-40 flex items-center p-4 lg:hidden">
+      <header className="text-text-base relative z-40 flex items-center p-4 lg:hidden">
         <button
           type="button"
           onClick={open}
@@ -31,11 +31,11 @@ export default function MobileNavbar() {
       )}
 
       <aside
-        className={`bg-core-white text-core-black fixed top-0 left-0 z-50 flex h-dvh w-80 flex-col shadow-2xl transition-transform duration-300 ease-in-out ${
+        className={`bg-background-base text-text-base fixed top-0 left-0 z-50 flex h-dvh w-80 flex-col shadow-2xl transition-transform duration-300 ease-in-out ${
           isOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
-        <div className="border-core-gray-light flex items-center justify-between border-b p-4">
+        <div className="border-accent-30 flex items-center justify-between border-b p-4">
           <h2 className="text-xl font-bold">Navigation</h2>
 
           <button
@@ -62,7 +62,7 @@ export default function MobileNavbar() {
                   {({ isActive }) => (
                     <span
                       className={`text-base leading-none font-medium ${
-                        isActive ? 'text-core-primary' : 'text-core-black'
+                        isActive ? 'text-primary-base' : 'text-text-base'
                       }`}
                     >
                       {key}

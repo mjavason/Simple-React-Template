@@ -31,8 +31,8 @@ function NavLink({ to, text }: { to: string; text: string }) {
     <AppLink to={to} prefetch="intent">
       {({ isActive }) => (
         <p
-          className={`hover:text-core-primary text-[20px] leading-none font-medium ${
-            isActive ? 'text-core-primary' : 'text-core-black'
+          className={`hover:text-primary-base text-[20px] leading-none font-medium ${
+            isActive ? 'text-primary-base' : 'text-text-base'
           }`}
         >
           {text}
@@ -47,7 +47,7 @@ function AnchorNavLink({ href, text }: { href: string; text: string }) {
     <a href={href}>
       <div key={href} className="mb-2 flex items-center gap-3 rounded-lg p-3">
         <p
-          className={`hover:text-core-primary text-[20px] leading-none font-medium`}
+          className={`hover:text-primary-base text-[20px] leading-none font-medium`}
         >
           {text}
         </p>
