@@ -1,0 +1,5 @@
+Your hosting provider must serve:
+
+/* -> /index.html 200
+
+Do not rewrite / to your React application.
