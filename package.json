@@ -9,7 +9,9 @@
     "test": "vitest run",
     "lint": "prettier --write .",
     "check": "prettier --write . && eslint --fix",
-    "prepare": "husky"
+    "prepare": "husky",
+    "deployment-build": "yarn install --frozen-lockfile && yarn build",
+    "deployment-publish-directory": "./dist"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
