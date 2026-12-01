@@ -29,29 +29,14 @@ export type MyProfileResponseType = {
   userType: string;
   gender: string;
   isActive: boolean;
-  orgType: string | null;
-  orgName: string | null;
-  orgSize: string | null;
-  parentEmail: string | null;
-  parentId: string | null;
-  parent: MyProfileResponseType | null; // Recursive type for parent user
-  parentalControlStartTime: string | null; // ISO timestamp
-  parentalControlEndTime: string | null; // ISO timestamp
-  isOnboardingCompleted: boolean;
-  isExpressRegistration: boolean;
-  controlPin: string;
-
-  // virtual
-  age?: string;
 
   createdAt: Date;
   updatedAt: Date;
 };
 
 export enum UserTypeEnum {
-  PARENT = 'parent',
-  CHILD = 'child',
-  ORGANIZATION = 'organization',
+  USER = 'user',
+  VENDOR = 'vendor',
   ADMIN = 'admin',
   SUPER = 'super',
 }

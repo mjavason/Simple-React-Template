@@ -1,12 +1,13 @@
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { QueryClientProvider } from 'react-query';
 import { HelmetProvider } from 'react-helmet-async';
 import { Toaster } from 'react-hot-toast';
 import { RouterProvider } from 'react-router-dom';
 import './app.css';
 import ErrorBoundary from './components/errorBoundary';
+import { getContext } from './integrations/tanstack-query/root-provider';
 import { router } from './routes/app.router';
 
-const queryClient = new QueryClient();
+const queryClient = getContext();
 
 function App() {
   return (

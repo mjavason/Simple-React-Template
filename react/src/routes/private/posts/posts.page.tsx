@@ -1,9 +1,9 @@
-import { Link } from 'react-router-dom';
 import { CookieKeys } from '@/common/constants/keys.constants';
 import { RoutesConst } from '@/common/constants/routes.constant';
 import PageContainer from '@/components/page-container';
-import { Button } from '@/components/ui/button';
+import { ButtonShad } from '@/components/ui/button';
 import { useAppNavigate } from '@/hooks/use-app-navigate.hook';
+import { Link } from 'react-router-dom';
 
 export default function PostsPage() {
   const navigate = useAppNavigate();
@@ -25,7 +25,7 @@ export default function PostsPage() {
           ))}
         </ul>
 
-        <Button
+        <ButtonShad
           variant={'destructive'}
           onClick={() => {
             cookieStore.delete(CookieKeys.AUTH_TOKEN);
@@ -33,7 +33,7 @@ export default function PostsPage() {
           }}
         >
           Logout
-        </Button>
+        </ButtonShad>
       </div>
     </PageContainer>
   );

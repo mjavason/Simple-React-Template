@@ -1286,13 +1286,6 @@
   dependencies:
     "@tanstack/query-devtools" "5.108.4"
 
-"@tanstack/react-query@^5.66.5":
-  version "5.108.4"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.4.tgz#345d86ef70f229cd47e725591ad3300dc134b10a"
-  integrity sha512-GlTa94kfEKTVsbzXe58rFA3GZ0ZE7N1aFtbZAfOS3XxMv8YNn4C+8rsz40LorHLazdm5PsqCroWaYAR+ZkMXMQ==
-  dependencies:
-    "@tanstack/query-core" "5.108.4"
-
 "@tanstack/solid-virtual@^3.13.52":
   version "3.13.58"
   resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.13.58.tgz#8e7d3fd6116cb83dccb71cf93d231db433f49cd5"
@@ -4435,7 +4428,7 @@ yoctocolors@^2.1.1:
   resolved "https://registry.yarnpkg.com/yoctocolors/-/yoctocolors-2.2.0.tgz#c4b68ee477f3982c33e4de24a5aa4a354be506d3"
   integrity sha512-xYqdZFUK/VYazNl/oCDYN+3WloWQwMfZxBoiNt6qNyk+xfOdi598muWE42rNZFp1kNOiqW936q5RhUdnpqElSg==
 
-zod@^4.2.0:
+zod@^4.2.0, zod@^4.6.7:
   version "4.6.7"
   resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
   integrity sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==

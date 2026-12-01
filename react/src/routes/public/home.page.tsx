@@ -1,6 +1,6 @@
 import { SkeletonLoader } from '@/components/loaders';
 import PageContainer from '@/components/page-container';
-import { Button } from '@/components/ui/button';
+import { ButtonShad } from '@/components/ui/button';
 import { toast } from 'react-hot-toast';
 
 function HomePage() {
@@ -9,7 +9,7 @@ function HomePage() {
       <div className="flex flex-col gap-8">
         <div>Hello</div>
 
-        <Button
+        <ButtonShad
           variant={'default'}
           onClick={() => {
             toast.success('Hello world');
@@ -17,7 +17,7 @@ function HomePage() {
           className={'max-w-50'}
         >
           Show Toast
-        </Button>
+        </ButtonShad>
 
         <div className="flex items-center gap-4">
           <SkeletonLoader className={'h-25 w-25 rounded-full'} />
