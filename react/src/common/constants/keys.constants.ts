@@ -9,4 +9,6 @@ export const CookieKeys = {
   REDIRECT_ROUTE: 'srt_redirect_route',
   ERROR_MESSAGE: 'error_message',
   USER_TYPE: 'user_type',
+  FORGOT_PASSWORD_EMAIL: 'forgot_password_email',
+  FORGOT_PASSWORD_CODE: 'forgot_password_code',
 };

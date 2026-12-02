@@ -14,10 +14,12 @@ const buttonVariants = cva(
         secondary:
           'bg-text-base text-background-10 hover:bg-text-50 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground',
         ghost:
-          'bg-background-10 border-secondary-50 text-text-base hover:bg-background-40 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground',
+          'bg-background-10 border-secondary-70 text-text-base hover:bg-background-40 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground',
         destructive:
           'bg-destructive-10 text-destructive-base hover:bg-destructive-20 focus-visible:border-destructive-40 focus-visible:ring-destructive-20 dark:bg-destructive-20 dark:hover:bg-destructive-30 dark:focus-visible:ring-destructive-40',
         link: 'text-primary-base underline-offset-4 hover:underline',
+        transparent:
+          'bg-transparent text-text-base hover:bg-transparent aria-expanded:bg-secondary aria-expanded:text-secondary-foreground',
       },
       size: {
         default:

@@ -8,7 +8,7 @@ export function useApiMutation<TBodyInput, TOutput>(
   method: 'GET' | 'POST' | 'PATCH' | 'PUT' | 'DELETE',
   invalidate: Array<string>,
   options?: {
-    onSuccess?: (data: TOutput) => void;
+    onSuccess?: (data: TOutput, input?: TBodyInput) => void;
     onError?: (error: Error) => void;
   },
 ) {
@@ -32,13 +32,13 @@ export function useApiMutation<TBodyInput, TOutput>(
         input.query,
       ),
 
-    onSuccess: (data) => {
+    onSuccess: (data, input) => {
       invalidate.forEach((key) => {
         qc.invalidateQueries({ queryKey: key });
       });
 
       if (options?.onSuccess) {
-        options.onSuccess(data);
+        options.onSuccess(data, input.body);
       } else {
         toast.success((data as { message?: string }).message ?? 'Successful');
       }

@@ -1,16 +1,22 @@
+import { Field, FieldError } from '@/components/ui/field';
+import { Input } from '@/components/ui/input';
 import { Eye, EyeOff } from 'lucide-react';
 import { useState } from 'react';
 import { ButtonShad } from '../ui/button';
-import { Field, FieldError } from '../ui/field';
-import { Input } from '../ui/input';
 
 interface PasswordInputProps {
   value: string;
   onChange: (value: string) => void;
+  placeholder?: string;
   error?: string;
 }
 
-export function PasswordInput({ value, onChange, error }: PasswordInputProps) {
+export function PasswordInput({
+  placeholder,
+  value,
+  onChange,
+  error,
+}: PasswordInputProps) {
   const [visible, setVisible] = useState(false);
 
   return (
@@ -21,15 +27,15 @@ export function PasswordInput({ value, onChange, error }: PasswordInputProps) {
           type={visible ? 'text' : 'password'}
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          placeholder="Enter your password"
+          placeholder={placeholder ?? 'Password'}
         />
 
         <ButtonShad
           type="button"
-          variant="ghost"
+          variant="transparent"
           size="icon"
           onClick={() => setVisible((prev) => !prev)}
-          className="absolute right-0 bottom-1 bg-transparent px-3 hover:bg-transparent"
+          className="absolute right-0 bottom-1 px-3"
           aria-label={visible ? 'Hide password' : 'Show password'}
           aria-pressed={visible}
         >
@@ -39,7 +45,6 @@ export function PasswordInput({ value, onChange, error }: PasswordInputProps) {
             <Eye className="text-text-base size-4" />
           )}
         </ButtonShad>
-        {/* </div> */}
       </div>
 
       {error && <FieldError>{error}</FieldError>}

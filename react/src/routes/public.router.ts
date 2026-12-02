@@ -1,28 +1,44 @@
-import { lazy } from 'react';
 import { RoutesConst } from '@/common/constants/routes.constant';
+import { lazy } from 'react';
 
-const HomePage = lazy(() => import('@/routes/public/home.page'));
+const RegisterPage = lazy(() => import('@/routes/public/auth/register.page'));
 const LoginPage = lazy(() => import('@/routes/public/auth/login.page'));
-const AboutPage = lazy(() => import('@/routes/public/about.page'));
-const SearchDemoPage = lazy(() => import('@/routes/public/search.page'));
 const SandBoxPage = lazy(() => import('@/routes/public/sandbox.page'));
 
+const ForgotPasswordPage = lazy(
+  () => import('@/routes/public/auth/forgot-password.page'),
+);
+
+const ResetPasswordPage = lazy(
+  () => import('@/routes/public/auth/reset-password.page'),
+);
+
+const ResetPasswordVerificationCodePage = lazy(
+  () => import('@/routes/public/auth/reset-password-verification-code.page'),
+);
+
+
 export const publicRoutes = [
-  { name: 'Home', path: '/', component: HomePage },
+  { name: 'Register', path: '/', component: RegisterPage },
   {
     name: 'Login',
     path: RoutesConst.LOGIN,
     component: LoginPage,
   },
   {
-    name: 'About Page',
-    path: RoutesConst.ABOUT,
-    component: AboutPage,
+    name: 'ForgotPassword',
+    path: RoutesConst.FORGOT_PASSWORD,
+    component: ForgotPasswordPage,
   },
   {
-    name: 'Search Demo Page',
-    path: RoutesConst.SEARCH,
-    component: SearchDemoPage,
+    name: 'ResetPassword',
+    path: RoutesConst.RESET_PASSWORD,
+    component: ResetPasswordPage,
+  },
+  {
+    name: 'ResetPasswordVerificationCode',
+    path: RoutesConst.RESET_PASSWORD_VERIFICATION_CODE,
+    component: ResetPasswordVerificationCodePage,
   },
   {
     name: 'Sandbox Page',

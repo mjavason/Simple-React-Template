@@ -1,7 +1,7 @@
-import { Menu, X } from 'lucide-react';
-import { AppLink } from '../app-link';
 import { RoutesConst } from '@/common/constants/routes.constant';
 import { useMobileNavStore } from '@/common/stores/nav-store';
+import { Menu, X } from 'lucide-react';
+import { AppLink } from '../app-link';
 
 export default function MobileNavbar() {
   const isOpen = useMobileNavStore((state) => state.isOpen);
@@ -10,7 +10,7 @@ export default function MobileNavbar() {
 
   return (
     <>
-      <header className="text-text-base relative z-40 flex items-center p-4 lg:hidden">
+      <header className="text-text-base relative z-40 flex items-center p-4 md:hidden">
         <button
           type="button"
           onClick={open}
@@ -35,7 +35,7 @@ export default function MobileNavbar() {
           isOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
-        <div className="border-accent-30 flex items-center justify-between border-b p-4">
+        <div className="border-text-20 flex items-center justify-between border-b p-4">
           <h2 className="text-xl font-bold">Navigation</h2>
 
           <button
@@ -49,28 +49,30 @@ export default function MobileNavbar() {
         </div>
 
         <nav className="flex-1 overflow-y-auto p-4">
-          {Object.entries(RoutesConst).map(
-            ([key, path]) =>
-              typeof path === 'string' && (
-                <AppLink
-                  key={key}
-                  to={path}
-                  onClick={close}
-                  className="mb-2 flex items-center gap-3 rounded-lg p-3 transition hover:translate-0.5"
-                  prefetch="intent"
-                >
-                  {({ isActive }) => (
-                    <span
-                      className={`text-base leading-none font-medium ${
-                        isActive ? 'text-primary-base' : 'text-text-base'
-                      }`}
-                    >
-                      {key}
-                    </span>
-                  )}
-                </AppLink>
-              ),
-          )}
+          {Object.entries(RoutesConst)
+            .filter(([key]) => key.toLowerCase() !== 'login')
+            .map(
+              ([key, path]) =>
+                typeof path === 'string' && (
+                  <AppLink
+                    key={key}
+                    to={path}
+                    onClick={close}
+                    className="mb-2 flex items-center gap-3 rounded-lg p-3 transition hover:translate-0.5"
+                    prefetch="intent"
+                  >
+                    {({ isActive }) => (
+                      <span
+                        className={`text-base leading-none font-medium ${
+                          isActive ? 'text-primary-base' : 'text-text-base'
+                        }`}
+                      >
+                        {key}
+                      </span>
+                    )}
+                  </AppLink>
+                ),
+            )}
         </nav>
       </aside>
     </>
