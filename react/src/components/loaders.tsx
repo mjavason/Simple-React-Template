@@ -2,8 +2,8 @@ import { cn } from 'cn';
 
 export const PageLoader = () => {
   return (
-    <div className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3">
-      <div className="border-accent size-8 animate-spin rounded-full border-4 border-t-transparent" />
+  <div id="initial-loader" aria-label="Loading" className="initial-loader">
+      <div aria-hidden="true" className="initial-spinner"></div>
     </div>
   );
 };
@@ -15,7 +15,7 @@ export function SkeletonLoader({
   ...props
 }: React.ComponentProps<'div'>) {
   const skeletonClass =
-    'relative overflow-hidden bg-muted before:absolute before:inset-y-0 before:left-0 before:w-6/7 before:bg-gradient-to-r before:from-transparent before:via-accent/10 before:to-transparent before:animate-shimmer';
+    'relative overflow-hidden bg-muted before:absolute before:inset-y-0 before:left-0 before:w-6/7 before:bg-gradient-to-r before:from-transparent before:via-accent-10 before:to-transparent before:animate-shimmer';
 
   return (
     <div

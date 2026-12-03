@@ -1,4 +1,4 @@
-import { Handwriting } from '@/components/animate/motion/handwriting';
+import { SkeletonLoader } from '@/components/loaders';
 import PageContainer from '@/components/page-container';
 
 function SandBoxPage() {
@@ -13,7 +13,9 @@ function SandBoxPage() {
       {/* <AnimatedText text={'Hello world'} /> */}
       {/* <HandwritingReveal /> */}
       {/* <AnimatedSignature /> */}
-      <Handwriting />
+      {/* <Handwriting /> */}
+
+      <SkeletonLoader className="h-32 w-32" />
     </PageContainer>
   );
 }
