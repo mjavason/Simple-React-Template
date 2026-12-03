@@ -49,25 +49,34 @@ export default function MobileNavbar() {
         </div>
 
         <nav className="flex-1 overflow-y-auto p-4">
-          <AppLink
-            key={RoutesConst.POSTS}
-            to={RoutesConst.POSTS}
-            onClick={close}
-            className="mb-2 flex items-center gap-3 rounded-lg p-3 transition hover:translate-0.5"
-            prefetch="intent"
-          >
-            {({ isActive }) => (
-              <span
-                className={`text-base leading-none font-medium ${
-                  isActive ? 'text-primary-base' : 'text-text-base'
-                }`}
-              >
-                {'Posts'}
-              </span>
-            )}
-          </AppLink>
+          <MobileNavLink to={RoutesConst.POSTS} title={'Posts'} />
+          <MobileNavLink to={RoutesConst.SANDBOX} title={'Sandbox'} />
         </nav>
       </aside>
     </>
+  );
+}
+
+function MobileNavLink({ to, title }: { to: string; title: string }) {
+  return (
+    <div>
+      <AppLink
+        key={to}
+        to={to}
+        onClick={close}
+        className="mb-2 flex items-center gap-3 rounded-lg p-3 transition hover:translate-0.5"
+        prefetch="intent"
+      >
+        {({ isActive }) => (
+          <span
+            className={`text-base leading-none font-medium ${
+              isActive ? 'text-primary-base' : 'text-text-base'
+            }`}
+          >
+            {title}
+          </span>
+        )}
+      </AppLink>
+    </div>
   );
 }

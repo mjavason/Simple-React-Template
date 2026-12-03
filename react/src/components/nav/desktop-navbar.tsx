@@ -10,6 +10,7 @@ export default function DesktopNavbar() {
           className="mb-2 flex items-center gap-3 rounded-lg p-3"
         >
           <NavLink to={RoutesConst.POSTS} text={'Posts'} />
+          <NavLink to={RoutesConst.SANDBOX} text={'Sandbox'} />
         </div>
       </div>
     </div>
