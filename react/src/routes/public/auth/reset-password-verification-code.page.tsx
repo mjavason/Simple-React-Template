@@ -4,9 +4,9 @@ import { UserTypeEnum } from '@/api/common/types/my-profile.type';
 import { VerificationCodeLength } from '@/common/constants/index.constants';
 import { CookieKeys } from '@/common/constants/keys.constants';
 import { RoutesConst } from '@/common/constants/routes.constant';
+import { OtpCodeInput } from '@/components/custom-ui/otp-code-input';
 import PageContainerNoNav from '@/components/page-container-no-nav';
 import { ButtonShad } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
 import { Spinner } from '@/components/ui/spinner';
 import { getCookie } from '@/helpers/cookie.helper';
 import { useAppNavigate } from '@/hooks/use-app-navigate.hook';
@@ -51,18 +51,15 @@ export default function LoginPage() {
         <div className="flex min-h-screen grow flex-col justify-center px-4 text-center sm:px-8">
           <h2 className="text-text-base text-[40px]">Verification Code</h2>
           <p className="text-background-80">
-            We sent a {VerificationCodeLength}-digit code to your code
+            We sent a {VerificationCodeLength}-digit code to your email
           </p>
           <form onSubmit={handleSubmit}>
             <div className="mt-8 flex flex-col gap-4">
-              <Input
-                id="code"
-                type="number"
-                placeholder="Code"
-                value={code}
-                onChange={(e) => setCode(e.target.value)}
-                autoComplete="code"
-                required
+              <OtpCodeInput
+                codeLength={parseInt(VerificationCodeLength)}
+                onChange={(value) => {
+                  setCode(value);
+                }}
               />
             </div>
 
