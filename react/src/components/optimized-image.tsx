@@ -19,7 +19,7 @@ function BaseImage({ className = '', onLoad, ...props }: ImageProps) {
   };
 
   return (
-    <div className="relative overflow-hidden">
+    <div className="relative w-fit shrink-0 overflow-hidden">
       {!loaded && <SkeletonLoader className="absolute inset-0 h-full w-full" />}
 
       <img
@@ -28,9 +28,7 @@ function BaseImage({ className = '', onLoad, ...props }: ImageProps) {
         className={`block object-cover transition-opacity duration-200 ${
           loaded ? 'opacity-100' : 'opacity-0'
         } ${className}`}
-        style={{
-          ...props.style,
-        }}
+        style={{ ...props.style }}
       />
     </div>
   );
