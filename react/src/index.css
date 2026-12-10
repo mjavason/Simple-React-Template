@@ -281,7 +281,7 @@
 }
 
 /* =========================================================
-   TAILWIND VARIABLE MAPPING
+   TAILWIND VARIABLE MAPPING - DON'T TOUCH
 ========================================================= */
 @theme inline {
   --color-primary-10: var(--primary-10);
@@ -403,7 +403,7 @@
 }
 
 /* =========================================================
-   SHADCN VARIABLE MAPPING
+   SHADCN VARIABLE MAPPING - DON'T TOUCH
 ========================================================= */
 @theme inline {
   --color-background: var(--color-background);
@@ -459,14 +459,14 @@
 }
 
 /* ==========================================================
-   SHADCN ROOT VARIABLES
+   SHADCN ROOT VARIABLES - DON'T TOUCH
 ========================================================= */
 :root {
   --radius: 0.625rem;
 }
 
 /* =========================================================
-   BASE STYLES
+   BASE STYLES - DON'T TOUCH
 ========================================================= */
 @layer base {
   * {
