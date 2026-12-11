@@ -9,7 +9,7 @@ import {
   useLocation,
 } from 'react-router-dom';
 import TopBarProgress from 'react-topbar-progress-indicator';
-import NotFound from '../components/notFound';
+import NotFound from '../components/not-found';
 import { PrivateRoute, privateRouteLoader } from './private.base';
 import { privateRoutes } from './private.router';
 import { PublicRoute, publicRouteLoader } from './public.base';

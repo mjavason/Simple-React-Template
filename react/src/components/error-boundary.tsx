@@ -1,5 +1,5 @@
 import { Component } from 'react';
-import BrokenPage from './brokenPageUI';
+import BrokenPage from './broken-page';
 import type { ErrorInfo } from 'react';
 
 interface PropsType {
