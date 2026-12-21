@@ -62,7 +62,7 @@ export default function LoginPage() {
         <div className="bg-text-base hidden min-h-[720px] w-[40%] md:flex" />
 
         <div className="flex min-h-screen grow flex-col justify-center px-4 text-center sm:px-8">
-          <h2 className="text-text-base text-[40px]">Reset Password</h2>
+          <h2 className="text-[40px]">Reset Password</h2>
           <p className="text-background-80">Enter new password</p>
           <form onSubmit={handleSubmit}>
             <div className="mt-8 flex flex-col gap-4">

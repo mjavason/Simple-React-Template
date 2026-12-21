@@ -95,7 +95,7 @@ export default function RegisterPage() {
         <div className="bg-text-base hidden min-h-[720px] w-[40%] md:flex" />
 
         <div className="flex min-h-screen grow flex-col justify-center px-4 text-center sm:px-8">
-          <h2 className="text-text-base text-[40px]">Join Us!</h2>
+          <h2 className="text-[40px]">Join Us!</h2>
           <form onSubmit={handleSubmit}>
             <div className="mt-8 flex flex-col gap-4">
               <Input
@@ -132,9 +132,7 @@ export default function RegisterPage() {
                     Already have an account?
                   </span>
                   <span> </span>
-                  <span className="text-text-base stroke-1 hover:underline">
-                    Login
-                  </span>
+                  <span className="stroke-1 hover:underline">Login</span>
                 </AppLink>
               </div>
             </div>

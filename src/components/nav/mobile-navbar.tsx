@@ -10,7 +10,7 @@ export default function MobileNavbar() {
 
   return (
     <>
-      <header className="text-text-base relative z-40 flex items-center p-4 md:hidden">
+      <header className="relative z-40 flex items-center p-4 md:hidden">
         <button
           type="button"
           onClick={open}
@@ -31,7 +31,7 @@ export default function MobileNavbar() {
       )}
 
       <aside
-        className={`bg-background-base text-text-base fixed top-0 left-0 z-50 flex h-dvh w-80 flex-col shadow-2xl transition-transform duration-300 ease-in-out ${
+        className={`bg-background-base fixed top-0 left-0 z-50 flex h-dvh w-80 flex-col shadow-2xl transition-transform duration-300 ease-in-out ${
           isOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >

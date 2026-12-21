@@ -39,11 +39,7 @@ export function PasswordInput({
           aria-label={visible ? 'Hide password' : 'Show password'}
           aria-pressed={visible}
         >
-          {visible ? (
-            <EyeOff className="text-text-base size-4" />
-          ) : (
-            <Eye className="text-text-base size-4" />
-          )}
+          {visible ? <EyeOff className="size-4" /> : <Eye className="size-4" />}
         </ButtonShad>
       </div>
 

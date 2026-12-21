@@ -91,7 +91,7 @@ export default function LoginPage() {
         <div className="bg-text-base hidden min-h-[720px] w-[40%] md:flex" />
 
         <div className="flex min-h-screen grow flex-col justify-center px-4 text-center sm:px-8">
-          <h2 className="text-text-base text-[40px]">Welcome Back!</h2>
+          <h2 className="text-[40px]">Welcome Back!</h2>
           <form onSubmit={handleSubmit}>
             <div className="mt-8 flex flex-col gap-4">
               <Input
@@ -106,7 +106,7 @@ export default function LoginPage() {
 
               <PasswordInput value={password} onChange={setPassword} />
 
-              <div className="text-text-base w-full text-right hover:underline">
+              <div className="w-full text-right hover:underline">
                 <AppLink to={RoutesConst.FORGOT_PASSWORD}>
                   <span>Forgot Password</span>
                 </AppLink>
@@ -154,9 +154,7 @@ export default function LoginPage() {
             <AppLink to={RoutesConst.REGISTER}>
               <span className="text-background-70">Don't have an account?</span>
               <span> </span>
-              <span className="text-text-base stroke-1 hover:underline">
-                Sign Up
-              </span>
+              <span className="stroke-1 hover:underline">Sign Up</span>
             </AppLink>
           </div>
 
