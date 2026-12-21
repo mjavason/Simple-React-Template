@@ -1,6 +1,7 @@
+import { cn } from 'cn';
 import Navbar from './nav/navbar';
 
-function PageContainer({
+export default function PageContainer({
   children,
   className = '',
 }: {
@@ -10,7 +11,7 @@ function PageContainer({
   return (
     <div
       id="page-container"
-      className={`bg-background-10 min-h-full max-w-screen ${className}`}
+      className={cn('bg-background-10 min-h-full max-w-screen', className)}
     >
       <Navbar />
       <div>{children}</div>
@@ -18,4 +19,22 @@ function PageContainer({
   );
 }
 
-export default PageContainer;
+export function PageContainerNoNav({
+  children,
+  className = '',
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div
+      id="page-container"
+      className={cn(
+        'bg-background-10 relative flex w-full flex-col',
+        className,
+      )}
+    >
+      {children}
+    </div>
+  );
+}

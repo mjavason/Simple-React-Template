@@ -5,7 +5,7 @@ import { VerificationCodeLength } from '@/common/constants/index.constants';
 import { CookieKeys } from '@/common/constants/keys.constants';
 import { RoutesConst } from '@/common/constants/routes.constant';
 import { OtpCodeInput } from '@/components/custom-ui/otp-code-input';
-import PageContainerNoNav from '@/components/page-container-no-nav';
+import { PageContainerNoNav } from '@/components/page-container';
 import { ButtonShad } from '@/components/ui/button';
 import { Spinner } from '@/components/ui/spinner';
 import { getCookie } from '@/helpers/cookie.helper';

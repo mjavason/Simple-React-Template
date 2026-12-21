@@ -6,7 +6,7 @@ import { RoutesConst } from '@/common/constants/routes.constant';
 import { AppLink } from '@/components/app-link';
 import Divider from '@/components/custom-ui/divider';
 import { PasswordInput } from '@/components/custom-ui/password-input';
-import PageContainerNoNav from '@/components/page-container-no-nav';
+import { PageContainerNoNav } from '@/components/page-container';
 import { ButtonShad } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Spinner } from '@/components/ui/spinner';

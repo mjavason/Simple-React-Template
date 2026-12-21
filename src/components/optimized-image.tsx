@@ -1,3 +1,4 @@
+import { cn } from 'cn';
 import * as React from 'react';
 import { SkeletonLoader } from './loaders';
 
@@ -19,15 +20,16 @@ function BaseImage({ className = '', onLoad, ...props }: ImageProps) {
   };
 
   return (
-    <div className="relative w-fit shrink-0 overflow-hidden">
+    <div className={cn('relative overflow-hidden', className)}>
       {!loaded && <SkeletonLoader className="absolute inset-0 h-full w-full" />}
 
       <img
         {...props}
+        // src={new URL(props.src!, window.location.origin).href}
         onLoad={handleLoad}
-        className={`block object-cover transition-opacity duration-200 ${
+        className={`h-full w-full object-cover transition-opacity duration-200 ${
           loaded ? 'opacity-100' : 'opacity-0'
-        } ${className}`}
+        }`}
         style={{ ...props.style }}
       />
     </div>

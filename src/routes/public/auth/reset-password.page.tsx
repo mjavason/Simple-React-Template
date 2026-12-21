@@ -3,7 +3,7 @@ import { UserTypeEnum } from '@/api/common/types/my-profile.type';
 import { CookieKeys } from '@/common/constants/keys.constants';
 import { RoutesConst } from '@/common/constants/routes.constant';
 import { PasswordInput } from '@/components/custom-ui/password-input';
-import PageContainerNoNav from '@/components/page-container-no-nav';
+import { PageContainerNoNav } from '@/components/page-container';
 import { ButtonShad } from '@/components/ui/button';
 import { Spinner } from '@/components/ui/spinner';
 import { getCookie } from '@/helpers/cookie.helper';

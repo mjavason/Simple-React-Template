@@ -1,6 +1,6 @@
-import { NavLink, useLocation, useResolvedPath } from 'react-router-dom';
-import type { NavLinkProps } from 'react-router-dom';
 import { useProgress } from '@/common/context/progress-context';
+import type { NavLinkProps } from 'react-router-dom';
+import { NavLink, useLocation, useResolvedPath } from 'react-router-dom';
 
 export function AppLink({ onClick, to, ...props }: NavLinkProps) {
   const { start } = useProgress();
@@ -11,6 +11,10 @@ export function AppLink({ onClick, to, ...props }: NavLinkProps) {
     resolvedPath.pathname === location.pathname &&
     resolvedPath.search === location.search &&
     resolvedPath.hash === location.hash;
+
+  // console.log('pathname', location.pathname, ',', resolvedPath.pathname);
+  // console.log('search', location.search, ',', resolvedPath.search);
+  // console.log('hash', location.hash, ',', resolvedPath.hash);
 
   return (
     <NavLink
