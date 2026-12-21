@@ -8,7 +8,10 @@ function PageContainer({
   className?: string;
 }) {
   return (
-    <div id="page-container" className={`min-h-full max-w-screen bg-background-10 ${className}`}>
+    <div
+      id="page-container"
+      className={`bg-background-10 min-h-full max-w-screen ${className}`}
+    >
       <Navbar />
       <div>{children}</div>
     </div>

@@ -63,43 +63,41 @@ function RouterLayout() {
   );
 }
 
-export const router = createBrowserRouter(
-  [
-    {
-      element: <RouterLayout />,
-      errorElement: <ErrorElement />,
-      children: [
-        {
-          element: <PublicRoute />,
-          loader: publicRouteLoader,
-          children: publicRoutes.map((route) => {
-            const Comp = route.component;
+export const router = createBrowserRouter([
+  {
+    element: <RouterLayout />,
+    errorElement: <ErrorElement />,
+    children: [
+      {
+        element: <PublicRoute />,
+        loader: publicRouteLoader,
+        children: publicRoutes.map((route) => {
+          const Comp = route.component;
 
-            return {
-              path: route.path,
-              element: <Comp />,
-            };
-          }),
-        },
+          return {
+            path: route.path,
+            element: <Comp />,
+          };
+        }),
+      },
 
-        {
-          element: <PrivateRoute />,
-          loader: privateRouteLoader,
-          children: privateRoutes.map((route) => {
-            const Comp = route.component;
+      {
+        element: <PrivateRoute />,
+        loader: privateRouteLoader,
+        children: privateRoutes.map((route) => {
+          const Comp = route.component;
 
-            return {
-              path: route.path,
-              element: <Comp />,
-            };
-          }),
-        },
+          return {
+            path: route.path,
+            element: <Comp />,
+          };
+        }),
+      },
 
-        {
-          path: '*',
-          element: <NotFound />,
-        },
-      ],
-    },
-  ],
-);
+      {
+        path: '*',
+        element: <NotFound />,
+      },
+    ],
+  },
+]);

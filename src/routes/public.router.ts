@@ -17,7 +17,6 @@ const ResetPasswordVerificationCodePage = lazy(
   () => import('@/routes/public/auth/reset-password-verification-code.page'),
 );
 
-
 export const publicRoutes = [
   { name: 'Register', path: '/', component: RegisterPage },
   {

@@ -1,65 +1,66 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#000000" />
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.ico" />
-  <meta name="theme-color" content="#000000" />
+    <!-- TODO: Setup site meta data -->
+    <title>Simple React App</title>
+    <meta
+      name="description"
+      content="Web site for easy frontend bootstrapping"
+    />
 
-  <!-- TODO: Setup site meta data -->
-  <title>Simple React App</title>
-  <meta name="description" content="Web site for easy frontend bootstrapping" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <!-- PWA Setup -->
+    <link rel="manifest" href="/site.webmanifest" />
 
-  <!-- PWA Setup -->
-  <link rel="manifest" href="/site.webmanifest" />
-
-  <!-- TODO: Setup your initial loader -->
-  <style>
-    .initial-loader {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      display: grid;
-      place-items: center;
-      background: #fffefe;
-    }
-
-    .initial-spinner {
-      position: relative;
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      border: 4px solid rgba(0, 0, 0, 0.01);
-      border-top-color: #ec6426;
-      animation: initial-spin 0.8s linear infinite;
-    }
-
-    @keyframes initial-spin {
-      to {
-        transform: rotate(360deg);
+    <!-- TODO: Setup your initial loader -->
+    <style>
+      .initial-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background: #fffefe;
       }
-    }
 
-    @keyframes initial-spin-reverse {
-      to {
-        transform: rotate(-360deg);
+      .initial-spinner {
+        position: relative;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: 4px solid rgba(0, 0, 0, 0.01);
+        border-top-color: #ec6426;
+        animation: initial-spin 0.8s linear infinite;
       }
-    }
-  </style>
-</head>
 
-<body>
-  <div id="root">
-    <div id="initial-loader" aria-label="Loading" class="initial-loader">
-      <div aria-hidden="true" class="initial-spinner"></div>
+      @keyframes initial-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes initial-spin-reverse {
+        to {
+          transform: rotate(-360deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root">
+      <div id="initial-loader" aria-label="Loading" class="initial-loader">
+        <div aria-hidden="true" class="initial-spinner"></div>
+      </div>
     </div>
-  </div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
-
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

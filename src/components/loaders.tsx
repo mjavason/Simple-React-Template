@@ -2,7 +2,7 @@ import { cn } from 'cn';
 
 export const PageLoader = () => {
   return (
-  <div id="initial-loader" aria-label="Loading" className="initial-loader">
+    <div id="initial-loader" aria-label="Loading" className="initial-loader">
       <div aria-hidden="true" className="initial-spinner"></div>
     </div>
   );
