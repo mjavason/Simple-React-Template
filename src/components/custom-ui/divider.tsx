@@ -1,11 +1,33 @@
 import { cn } from 'cn';
 
-function Divider({ text, className }: { text: string; className: string }) {
+type DividerProps = {
+  text?: string;
+  orientation?: 'horizontal' | 'vertical';
+  className?: string;
+};
+
+/*
+bg controls its color
+*/
+function Divider({
+  text,
+  orientation = 'horizontal',
+  className,
+}: DividerProps) {
+  const isHorizontal = orientation === 'horizontal';
+
   return (
-    <div className={cn('flex items-center gap-3', className)}>
-      <div className="h-px flex-1 bg-gray-300" />
-      <span className={'text-[16px]'}>{text}</span>
-      <div className="h-px flex-1 bg-gray-300" />
+    <div
+      className={cn(
+        'flex items-center',
+        isHorizontal ? 'flex-row gap-3' : 'flex-col gap-3',
+      )}
+    >
+      <div className={cn('bg-secondary-base h-px w-full', className)} />
+      {text && <span className="text-[16px]">{text}</span>}
+      {text && (
+        <div className={cn('bg-secondary-base h-px w-full', className)} />
+      )}
     </div>
   );
 }

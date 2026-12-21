@@ -156,7 +156,7 @@ export default function RegisterPage() {
               )}
             </ButtonShad>
           </form>
-          <Divider className="py-4" text="or" />
+          <Divider className="bg-secondary-60 my-4" text="or" />
 
           <ButtonShad
             type="button"
