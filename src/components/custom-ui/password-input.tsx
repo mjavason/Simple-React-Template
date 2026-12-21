@@ -32,7 +32,7 @@ export function PasswordInput({
 
         <ButtonShad
           type="button"
-          variant="transparent"
+          variant="ghost"
           size="icon"
           onClick={() => setVisible((prev) => !prev)}
           className="absolute right-0 bottom-1 px-3"

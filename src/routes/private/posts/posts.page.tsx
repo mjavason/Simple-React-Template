@@ -29,7 +29,7 @@ export default function PostsPage() {
           variant={'destructive'}
           onClick={() => {
             cookieStore.delete(CookieKeys.AUTH_TOKEN);
-            navigate(RoutesConst.HOME);
+            navigate(RoutesConst.LOGIN);
           }}
         >
           Logout

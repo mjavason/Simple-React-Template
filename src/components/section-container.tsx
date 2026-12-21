@@ -47,11 +47,7 @@ export function LeanSectionContainer({
 
       <section
         id={id}
-        className={cn(
-          'w-full px-4 md:px-8',
-          !hasDivider && 'mt-4',
-          className,
-        )}
+        className={cn('w-full px-4 md:px-8', !hasDivider && 'mt-4', className)}
       >
         {children}
       </section>
