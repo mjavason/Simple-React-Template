@@ -134,7 +134,7 @@ export default function LoginPage() {
 
           <ButtonShad
             type="button"
-            className="w-full py-6"
+            className="w-full py-6 border border-secondary-30"
             variant="ghost"
             disabled={isGoogleLoading || isFirebaseLoggingIn}
             onClick={handleGoogleSignIn}

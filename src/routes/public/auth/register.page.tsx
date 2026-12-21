@@ -160,7 +160,7 @@ export default function RegisterPage() {
 
           <ButtonShad
             type="button"
-            className="w-full py-6"
+            className="border-secondary-30 w-full border py-6"
             variant="ghost"
             disabled={isGoogleLoading || isFirebaseSigningUp}
             onClick={handleGoogleSignIn}
