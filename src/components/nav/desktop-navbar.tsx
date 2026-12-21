@@ -1,7 +1,11 @@
+import { useLogout } from '@/api/auth/auth.api';
 import { RoutesConst } from '@/common/constants/routes.constant';
 import { AppLink } from '../app-link';
+import { ButtonShad } from '../ui/button';
 
 export default function DesktopNavbar() {
+  const logout = useLogout();
+
   return (
     <div className="mt-6 hidden w-full justify-end px-15 md:flex">
       <div className="flex justify-between gap-8">
@@ -11,6 +15,15 @@ export default function DesktopNavbar() {
         >
           <NavLink to={RoutesConst.POSTS} text={'Posts'} />
           <NavLink to={RoutesConst.SANDBOX} text={'Sandbox'} />
+          <ButtonShad
+            variant={'destructive'}
+            onClick={() => {
+              logout();
+            }}
+            className="text-text-base cursor-pointer text-[20px] leading-none font-medium"
+          >
+            Logout
+          </ButtonShad>
         </div>
       </div>
     </div>
