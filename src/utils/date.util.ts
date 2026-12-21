@@ -80,3 +80,41 @@ export function formatFriendlyDateTime(
     (token) => tokens[token],
   );
 }
+
+export const timeAgo = (date: string | Date): string => {
+  const now = new Date();
+  const past = new Date(date);
+
+  const diff = Math.floor((now.getTime() - past.getTime()) / 1000);
+
+  if (diff < 0) return 'just now';
+
+  if (diff < 60) return `${diff}s`;
+
+  const minutes = Math.floor(diff / 60);
+  if (minutes < 60) return `${minutes}m`;
+
+  const hours = Math.floor(diff / 3600);
+  if (hours < 24) return `${hours}h`;
+
+  const days = Math.floor(diff / 86400);
+
+  if (days === 1) return 'yesterday';
+
+  if (days < 7) {
+    return past.toLocaleDateString('en-US', { weekday: 'long' });
+  }
+
+  if (days < 365) {
+    return past.toLocaleDateString('en-US', {
+      day: 'numeric',
+      month: 'short',
+    });
+  }
+
+  return past.toLocaleDateString('en-US', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+};
