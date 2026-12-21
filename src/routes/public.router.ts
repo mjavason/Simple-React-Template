@@ -18,7 +18,7 @@ const ResetPasswordVerificationCodePage = lazy(
 );
 
 export const publicRoutes = [
-  { name: 'Register', path: '/', component: RegisterPage },
+  { name: 'Register', path: RoutesConst.REGISTER, component: RegisterPage },
   {
     name: 'Login',
     path: RoutesConst.LOGIN,
@@ -40,7 +40,7 @@ export const publicRoutes = [
     component: ResetPasswordVerificationCodePage,
   },
   {
-    name: 'Sandbox Page',
+    name: 'SandboxPage',
     path: RoutesConst.SANDBOX,
     component: SandBoxPage,
   },
