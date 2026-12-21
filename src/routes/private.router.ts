@@ -19,7 +19,7 @@ export const privateRoutes = [
     path: RoutesConst.POST_CONTENT(),
     component: PostContentPage,
   },
-    {
+  {
     name: 'SandboxPrivatePage',
     path: RoutesConst.SANDBOX_PRIVATE,
     component: SandBoxPage,
