@@ -1,25 +1,31 @@
 import { CookieKeys } from '@/common/constants/keys.constants';
+import { RoutesConst } from '@/common/constants/routes.constant';
 import { getCookie, removeCookie, setCookie } from '@/helpers/cookie.helper';
 
 function handleAuthError(status: number) {
   if (status === 401) {
-    // clear auth state
+    if (typeof window !== 'undefined') {
+      const currentRoute =
+        window.location.pathname +
+        window.location.search +
+        window.location.hash;
+
+      setCookie(CookieKeys.REDIRECT_ROUTE, currentRoute);
+    }
+
     removeCookie(CookieKeys.AUTH_TOKEN);
     setCookie(CookieKeys.ERROR_MESSAGE, 'Session expired');
 
+    // hard redirect
     // optional: clear other client caches
     if (typeof window !== 'undefined') {
       sessionStorage.clear();
       localStorage.clear();
-    }
-
-    // hard redirect
-    if (typeof window !== 'undefined') {
-      window.location.href = '/login';
+      window.location.href = RoutesConst.LOGIN;
     }
 
     // stop further execution
-    throw new Error('Forbidden');
+    throw new Error('Unauthorized');
   }
 }
 
