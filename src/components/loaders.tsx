@@ -14,12 +14,16 @@ export function SkeletonLoader({
   className,
   ...props
 }: React.ComponentProps<'div'>) {
-  const skeletonClass =
-    'relative overflow-hidden bg-muted before:absolute before:inset-y-0 before:left-0 before:w-6/7 before:bg-gradient-to-r before:from-transparent before:via-primary-10 before:to-transparent before:animate-shimmer';
-
   return (
     <div
-      className={cn(`${skeletonClass} h-full w-full`, className, { ...props })}
+      className={cn(
+        'bg-background-60 relative h-full w-full overflow-hidden',
+        'before:absolute before:inset-y-0 before:left-0 before:w-6/7',
+        'before:via-primary-10 before:bg-gradient-to-r before:from-transparent before:to-transparent',
+        'before:animate-shimmer',
+        className,
+      )}
+      {...props}
     />
   );
 }
